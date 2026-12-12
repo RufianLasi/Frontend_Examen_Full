@@ -1,0 +1,157 @@
+html,
+body,
+#root,
+main,
+.min-vh-100 {
+  background-color: #120822 !important;
+  color: #ffffff !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+
+.navbar,
+.navbar.bg-dark {
+  background-color: #1a0b36 !important;
+  border-bottom: 1px solid #38186d !important;
+}
+
+.p-5.bg-dark,
+.bg-dark {
+  background-color: #1b0e36 !important;
+  border: 1px solid #38186d !important;
+}
+
+
+footer,
+.footer,
+footer.bg-dark,
+footer.bg-black {
+  background-color: #1a0b36 !important;
+  border-top: 1px solid #38186d !important;
+  color: #ffffff !important;
+}
+
+footer p,
+footer span,
+footer div {
+  color: #d8b4fe !important;
+  font-weight: 500;
+}
+
+
+.card,
+.card-gamestore {
+  background-color: #211042 !important;
+  border: 1px solid #3d1c73 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover,
+.card-gamestore:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.35) !important;
+  border-color: #8b5cf6 !important;
+}
+
+.card-body {
+  background-color: #211042 !important;
+  color: #ffffff !important;
+}
+
+.btn-purple-gamestore,
+.card .btn-dark {
+  background-color: #8b5cf6 !important;
+  color: #ffffff !important;
+  border: none !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  padding: 10px 16px !important;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-purple-gamestore:hover,
+.card .btn-dark:hover {
+  background-color: #7c3aed !important;
+  color: #ffffff !important;
+  transform: scale(1.02);
+}
+
+
+label,
+.form-label,
+.form-check-label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.4rem !important;
+  display: inline-block !important;
+  opacity: 1 !important;
+}
+
+.form-control,
+.form-select {
+  background-color: #2a1550 !important;
+  border: 1px solid #4a248c !important;
+  color: #ffffff !important;
+  border-radius: 8px !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #32195f !important;
+  border-color: #8b5cf6 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 0 0.25rem rgba(139, 92, 246, 0.25) !important;
+}
+
+.form-control::placeholder,
+input::placeholder,
+textarea::placeholder,
+::-webkit-input-placeholder,
+::-moz-placeholder,
+:-ms-input-placeholder {
+  color: #c4b5fd !important;
+  opacity: 0.85 !important;
+}
+
+.form-select option {
+  background-color: #1a0b36 !important;
+  color: #ffffff !important;
+}
+
+.invalid-feedback {
+  color: #ff6b6b !important;
+  font-weight: 500 !important;
+}
+
+
+.text-muted,
+.card .text-muted,
+.card-subtitle,
+small.text-muted,
+.card-title.text-muted,
+.text-secondary {
+  color: #d8b4fe !important; /* Lavanda de alto contraste para métricas */
+  font-weight: 700 !important;
+  letter-spacing: 0.5px;
+  opacity: 1 !important;
+}
+
+.table-dark {
+  --bs-table-bg: #211042 !important;
+  --bs-table-striped-bg: #28144f !important;
+  --bs-table-hover-bg: #32195f !important;
+  color: #ffffff !important;
+}
+
+.table > :not(caption) > * > * {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border-bottom-color: #3d1c73 !important;
+}
+
+.table th {
+  color: #facc15 !important;
+  font-weight: 600;
+}
